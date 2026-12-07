@@ -1,0 +1,12 @@
+{
+  "compilerOptions": {
+    "checkJs": true,
+    "noImplicitAny": false
+  },
+  "include": [
+    "tests/**/*.js",
+    "pages/**/*.js",
+    "data/**/*.js",
+    "playwright.config.js"
+  ]
+}
